@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>シンプルモバイルオーダー</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <!--javascriptファイルの読み込み-->
+    <script src="script.js" type="text/javascript" charset="utf-8"></script>
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>モバイルオーダー</h1>
+    </header>
+
+    <main class="app-main">
+      <section class="menu-section">
+        <h2>メニュー</h2>
+        <div id="menuContainer" class="menu-container">
+          <!-- メニューカードをクリックしたら関数にメニュー名を渡す -->
+          <div class="menu-card">
+            <img src="images/hamburger.jpg" alt="ハンバーガー" />
+            <div class="menu-info">
+              <h3>ハンバーガー</h3>
+            </div>
+          </div>
+          <!-- メニューカードをクリックしたら関数にメニュー名を渡す -->
+          <div class="menu-card">
+            <img src="images/pizza.jpg" alt="ピザ" />
+            <div class="menu-info">
+              <h3>ピザ</h3>
+            </div>
+          </div>
+          <!-- メニューカードをクリックしたら関数にメニュー名を渡す -->
+          <div class="menu-card">
+            <img src="images/salad.jpg" alt="サラダ" />
+            <div class="menu-info">
+              <h3>サラダ</h3>
+            </div>
+          </div>
+          <!-- メニューカードをクリックしたら関数にメニュー名を渡す -->
+          <div class="menu-card">
+            <img src="images/fries.jpg" alt="ポテトフライ" />
+            <div class="menu-info">
+              <h3>ポテトフライ</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="selected-section">
+        <h2>選択中メニュー</h2>
+        <div id="selectedMenus" class="selected-menus">
+          <!-- 選択中のメニューがここに表示されます 下記のサンプルのように表示-->
+          <!-- <div class="selected-menu-item">ハンバーガー</div> -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>&copy; シンプルモバイルオーダー</p>
+    </footer>
+  </body>
+</html>
